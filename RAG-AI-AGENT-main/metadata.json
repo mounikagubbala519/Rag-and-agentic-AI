@@ -1,0 +1,6 @@
+{
+  "name": "Hospital AI Assistant",
+  "description": "A multi-agent healthcare platform with AI triage, voice-activated smart consultations, multi-modal medical report analysis, doctor recommendations, and interactive appointment booking.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
